@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0e0f13">
+    <link rel="apple-touch-icon" href="./icons/icon-192.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Woodshed</h1>
+      <button id="install-btn" hidden>Install</button>
+      <header>
+
+        <main>
+          <section id="screen-welcome" class="screen">
+            <h2> What do you want to learn? </h2>
+            <div class="instrument-grid" id="instrument-grid"></div>
+          </section>
+
+          <section id="screen-assess" class="screen" hidden>
+            <h2>Play this for me</h2>
+            <p id="assess-prompt">-</p>
+            <div class="tuner">
+              <div id="note-name">-</div>
+              <div class="cents-bar"><div id="cents-needle"></div></div>
+              <div id="hz">0 Hz</div>
+            </div>
+            <canvas id="viz" width="600" height="120"></canvas>
+            <button id="assess-start" class="primary">Start</button>
+          </section>
+
+          <secction id="screen-result" class="screen" hidden>
+            <h2>You're a <span id="level-label">-</span></h2>
+            <ul id="score-breakdown"></ul>
+            <button id="to-practice" class="primary">Let's Practice</button>
+          </secction>
+
+          <section id="screen practice" class="screen" hidden>
+            <h2 id="exercise-title">-</h2>
+            <p id="exercise-desc"></p>
+            <div id="exercise-targets"></div>
+            <div class="tuner">
+              <div id="live-note">-</div>
+              <div class="cents-bar"><div id="live-needle"></div></div> </div>
+            <button id="practice-start" class="primary">Start</button> <button id="practice-stop" hidden>Stop</button>
+          </section>
+
+          <section id="screen-feedback" class="screen" hidden>
+            <h2>Here's how that went</h2>
+            <div id="feedback-body"></div>
+            <h3>Homework</h3>
+            <ul id="homework-list"></ul>
+            <button id="again" class="primary">Go again </button>
+          </section>
+        </main>
+
+      </header>
+    </header>
+    <script src="app.js"></script>
+    <script src="music.js"></script>
+    <script src="pitch.js"></script>
+    <script src="audio-engine.js"></script>
+    <script src="notes.js"></script>
+    <script src="metronome.js"></script>
+    <script src="assess.js"></script>
+    <script src="coach.js"></script>
+    <script src="manifest.json"></script>
+  </body>
+</html>
